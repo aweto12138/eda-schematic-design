@@ -1,0 +1,4 @@
+interface:
+  display_name: "EDA 原生原理图设计与审图"
+  short_description: "直接在 EDA 中绘制紧凑的 A4 原理图，核对手册、选型、标签和网表"
+  default_prompt: "请用 $eda-schematic-design 在接入的 EDA 中绘制原生原理图，先核对手册和可采购料号，再按 A4 排版并逐脚复查。"
